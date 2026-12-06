@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080711" />
+  <title>A Little Universe — For You</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="page">
+    <header class="topbar">
+      <div class="brand"><span class="brand-dot"></span> A LITTLE UNIVERSE</div>
+      <div class="top-note">made with a little magic ✦</div>
+    </header>
+
+    <section class="hero">
+      <div class="copy">
+        <p class="eyebrow">A PORTRAIT MADE OF LIGHT</p>
+        <h1>Some people<br />are <span>their own</span><br />kind of magic.</h1>
+        <p class="description">A little constellation, made from a photograph and a thousand tiny lights.</p>
+        <div class="controls">
+          <button id="toggleMotion" class="primary-button">Pause animation</button>
+          <button id="rebuild" class="ghost-button">Recreate particles ↗</button>
+        </div>
+        <p class="hint">Move your cursor over the portrait and watch the lights respond.</p>
+      </div>
+
+      <div class="portrait-card">
+        <div class="card-top"><span>✦ HER LITTLE GALAXY</span><span class="live"><i></i> LIVE</span></div>
+        <div class="canvas-wrap">
+          <canvas id="portrait" aria-label="Animated particle portrait"></canvas>
+          <div id="loading" class="loading">Creating her little universe<span>...</span></div>
+        </div>
+        <div class="card-bottom">
+          <span>one of one</span>
+          <span>✧ forever glowing ✧</span>
+        </div>
+      </div>
+    </section>
+
+    <footer><span>FOR SOMEONE SPECIAL</span><span>✦ &nbsp; MADE OF LIGHT &nbsp; ✦</span></footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

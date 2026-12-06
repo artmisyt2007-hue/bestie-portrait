@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #080711;
+  --text: #f8f2f7;
+  --muted: #aaa1b2;
+  --pink: #f5a8d2;
+  --lavender: #bba9ff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--text);
+  background: radial-gradient(ellipse at 75% 45%, #21152b 0%, #100d1b 38%, var(--bg) 76%);
+  font-family: 'DM Sans', sans-serif;
+}
+.ambient { position: fixed; width: 360px; height: 360px; border-radius: 50%; filter: blur(110px); opacity: .17; pointer-events: none; }
+.ambient-one { background: #c04b9a; top: 5%; right: 8%; }
+.ambient-two { background: #6555cb; bottom: -12%; left: 8%; }
+.page { width: min(1180px, calc(100% - 56px)); min-height: 100vh; margin: auto; display: flex; flex-direction: column; position: relative; z-index: 1; }
+.topbar, footer { display: flex; justify-content: space-between; align-items: center; }
+.topbar { padding: 34px 0; border-bottom: 1px solid #ffffff13; }
+.brand, .top-note, .eyebrow, .card-top, .card-bottom, footer { font-family: 'DM Mono', monospace; letter-spacing: .13em; }
+.brand { font-size: 11px; display: flex; align-items: center; gap: 10px; }
+.brand-dot { width: 7px; height: 7px; background: var(--pink); border-radius: 50%; box-shadow: 0 0 14px var(--pink); }
+.top-note { font-size: 10px; color: #a99caf; }
+.hero { flex: 1; display: grid; grid-template-columns: .9fr 1.1fr; gap: 7%; align-items: center; padding: 65px 0 75px; }
+.eyebrow { font-size: 10px; color: var(--pink); margin: 0 0 24px; }
+h1 { font-family: 'Playfair Display', serif; font-size: clamp(48px, 6vw, 76px); line-height: 1.04; letter-spacing: -.045em; font-weight: 500; margin: 0; }
+h1 span { color: var(--pink); font-style: italic; }
+.description { max-width: 360px; color: var(--muted); line-height: 1.8; font-size: 14px; margin: 25px 0 30px; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; }
+button { font: 500 11px 'DM Sans', sans-serif; cursor: pointer; border-radius: 3px; padding: 13px 17px; transition: .2s ease; }
+.primary-button { color: #1b1020; background: #f2b1d7; border: 1px solid #f2b1d7; }
+.primary-button:hover { background: #ffd0e9; transform: translateY(-2px); }
+.ghost-button { color: #e9dce9; background: #ffffff08; border: 1px solid #ffffff2b; }
+.ghost-button:hover { border-color: var(--pink); }
+.hint { color: #81778b; font-size: 11px; margin-top: 22px; }
+.portrait-card { width: 100%; max-width: 560px; justify-self: end; padding: 17px; background: linear-gradient(145deg, #ffffff12, #ffffff04); border: 1px solid #ffffff24; box-shadow: 0 25px 90px #0008, inset 0 1px #ffffff12; backdrop-filter: blur(14px); }
+.card-top, .card-bottom { display: flex; justify-content: space-between; color: #a99daf; font-size: 9px; }
+.card-top { padding: 2px 3px 14px; }
+.live { color: #d9cbd9; }
+.live i { display: inline-block; width: 5px; height: 5px; background: #a9f1c4; border-radius: 50%; margin: 0 5px 1px 0; box-shadow: 0 0 9px #a9f1c4; }
+.canvas-wrap { position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 45%, #39223c, #100e1b 70%); aspect-ratio: 4 / 4.2; }
+canvas { display: block; width: 100%; height: 100%; }
+.loading { position: absolute; inset: 0; display: grid; place-content: center; color: #e9c8df; font: 11px 'DM Mono', monospace; letter-spacing: .1em; background: #100e1b; transition: opacity .5s; }
+.loading span { display: inline; animation: blink .8s infinite alternate; }
+@keyframes blink { to { opacity: .15; } }
+.card-bottom { padding: 14px 3px 1px; font-size: 8px; }
+footer { border-top: 1px solid #ffffff13; padding: 22px 0 27px; color: #756b7d; font-size: 8px; }
+@media (max-width: 800px) {
+  .page { width: min(560px, calc(100% - 36px)); }
+  .hero { grid-template-columns: 1fr; gap: 42px; padding: 48px 0; }
+  .portrait-card { justify-self: center; }
+  h1 { font-size: clamp(48px, 12vw, 68px); }
+}
+@media (max-width: 420px) {
+  .topbar { padding: 24px 0; }
+  .top-note { font-size: 8px; }
+  footer { font-size: 7px; }
+}
