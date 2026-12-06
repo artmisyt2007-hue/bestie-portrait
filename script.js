@@ -5,7 +5,7 @@ const toggleButton = document.getElementById('toggleMotion');
 const rebuildButton = document.getElementById('rebuild');
 
 const image = new Image();
-image.src = 'assets/bestie.webp';
+image.src = 'bestie.webp';
 
 let particles = [];
 let running = true;
